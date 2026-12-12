@@ -21,7 +21,7 @@
 - 🌱 **Currently Learning:** Advanced Python, Machine Learning, Predictive Modeling
 - 🤝 **Looking For:** Upcoming ** Summer 2027 Co-op Opportunities** in Data Analytics, Product Management, or Business Systems
 - 😄 **Pronouns:** She/Her
-- ⚡ **Fun Fact:** Outside of coding and data, I love **photography** 📸
+- ⚡ **Fun Fact:** Outside of coding and data, I love ** sports photography** 📸
 
 ---
 
