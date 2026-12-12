@@ -19,7 +19,7 @@
 - 💼 **Experience:** Data & Automation at **OpenText** | Previously Analytics & Insights at **Scotiabank**
 - 🔭 **Currently Working On:** End-to-end data analytics pipelines, workflow automation tools, and personal projects
 - 🌱 **Currently Learning:** Advanced Python, Machine Learning, Predictive Modeling
-- 🤝 **Looking For:** Upcoming ** Summer 2027 Co-op Opportunities** in Data Analytics, Product Management, or Business Systems
+- 🤝 **Looking For:** Upcoming **Summer 2027 Co-op Opportunities** in Data Analytics, Product Management, or Business Systems
 - 😄 **Pronouns:** She/Her
 - ⚡ **Fun Fact:** Outside of coding and data, I love **sports photography** 📸
 
