@@ -18,8 +18,8 @@
 - 🎓 **Education:** 3rd-Year Honours Management Engineering student at the **University of Waterloo**
 - 💼 **Experience:** Data & Automation at **OpenText** | Previously Analytics & Insights at **Scotiabank**
 - 🔭 **Currently Working On:** End-to-end data analytics pipelines, workflow automation tools, and personal projects
-- 🌱 **Currently Learning:** Advanced Python, JavaScript, and scalable system design
-- 🤝 **Looking For:** Upcoming **2027 Co-op Opportunities** in Data Analytics, Product Management, or Business Systems
+- 🌱 **Currently Learning:** Advanced Python, Machine Learning, Predictive Modeling
+- 🤝 **Looking For:** Upcoming ** Summer 2027 Co-op Opportunities** in Data Analytics, Product Management, or Business Systems
 - 😄 **Pronouns:** She/Her
 - ⚡ **Fun Fact:** Outside of coding and data, I love **photography** 📸
 
